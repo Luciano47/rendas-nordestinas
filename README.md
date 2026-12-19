@@ -1,4 +1,4 @@
-# Morfeu Loja 🛍️
+# Rendas Nordestinas 🛍️
 Loja com estoque do fornecedor (dropshipping): cadastra produto, margem, pedido vai pro fornecedor entregar. Biquíni, canga e lingerie de renda importada, todos os tamanhos, pra todos 🌈 Mosca sempre ativa. Teste 100/100 + Mosca 100/100.
 Rodar: `python3 loja.py`
 
